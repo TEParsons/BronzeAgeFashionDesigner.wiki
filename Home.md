@@ -3,7 +3,7 @@ You are a fashion designer in the 5th century BC, your job is to use motifs from
 
 # Cultures
 Each item of clothing will have a different appeal to different cultures, and each tile on the map will have a different mix of cultures living within it. The eight cultures are:
-- [[Greek]]
+- [[Cultures#Greek]]
 - [[Thracean]]
 - [[Celtic]]
 - [[Iberian]]
